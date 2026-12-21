@@ -1,0 +1,48 @@
+﻿namespace PetShopOtomasyon.Forms
+{
+    partial class SatislarForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        protected override void Dispose(bool disposing) { if (disposing && (components != null)) components.Dispose(); base.Dispose(disposing); }
+        private void InitializeComponent()
+        {
+            this.lblBaslik = new System.Windows.Forms.Label();
+            this.grpForm = new System.Windows.Forms.GroupBox();
+            this.lblId = new System.Windows.Forms.Label(); this.txtId = new System.Windows.Forms.TextBox();
+            this.lblMusteri = new System.Windows.Forms.Label(); this.cmbMusteri = new System.Windows.Forms.ComboBox();
+            this.lblOdeme = new System.Windows.Forms.Label(); this.cmbOdeme = new System.Windows.Forms.ComboBox();
+            this.lblDurum = new System.Windows.Forms.Label(); this.cmbDurum = new System.Windows.Forms.ComboBox();
+            this.lblAciklama = new System.Windows.Forms.Label(); this.txtAciklama = new System.Windows.Forms.TextBox();
+            this.btnEkle = new System.Windows.Forms.Button(); this.btnGuncelle = new System.Windows.Forms.Button(); this.btnSil = new System.Windows.Forms.Button();
+            this.btnListele = new System.Windows.Forms.Button(); this.btnGetir = new System.Windows.Forms.Button(); this.btnTemizle = new System.Windows.Forms.Button();
+            this.dgv = new System.Windows.Forms.DataGridView(); this.lblDurum2 = new System.Windows.Forms.Label();
+            this.grpForm.SuspendLayout(); ((System.ComponentModel.ISupportInitialize)(this.dgv)).BeginInit(); this.SuspendLayout();
+            this.lblBaslik.BackColor = System.Drawing.Color.FromArgb(149,117,205); this.lblBaslik.Dock = System.Windows.Forms.DockStyle.Top; this.lblBaslik.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.lblBaslik.ForeColor = System.Drawing.Color.White; this.lblBaslik.Location = new System.Drawing.Point(0,0); this.lblBaslik.Padding = new System.Windows.Forms.Padding(10,0,0,0);
+            this.lblBaslik.Size = new System.Drawing.Size(1000,50); this.lblBaslik.Text = "🧾  Satışlar Yönetimi"; this.lblBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpForm.Dock = System.Windows.Forms.DockStyle.Top; this.grpForm.Location = new System.Drawing.Point(0,50); this.grpForm.Size = new System.Drawing.Size(1000,150); this.grpForm.Text = "Satış Bilgileri (CRUD - Stored Procedure)";
+            this.lblId.AutoSize=true; this.lblId.Location=new System.Drawing.Point(20,30); this.lblId.Text="Satış ID:"; this.txtId.Location=new System.Drawing.Point(90,27); this.txtId.Size=new System.Drawing.Size(90,23);
+            this.lblMusteri.AutoSize=true; this.lblMusteri.Location=new System.Drawing.Point(210,30); this.lblMusteri.Text="Müşteri:"; this.cmbMusteri.DropDownStyle=System.Windows.Forms.ComboBoxStyle.DropDownList; this.cmbMusteri.Location=new System.Drawing.Point(270,27); this.cmbMusteri.Size=new System.Drawing.Size(240,23);
+            this.lblOdeme.AutoSize=true; this.lblOdeme.Location=new System.Drawing.Point(530,30); this.lblOdeme.Text="Ödeme Tipi:"; this.cmbOdeme.DropDownStyle=System.Windows.Forms.ComboBoxStyle.DropDownList; this.cmbOdeme.Location=new System.Drawing.Point(610,27); this.cmbOdeme.Size=new System.Drawing.Size(140,23); this.cmbOdeme.Items.AddRange(new object[] { "Nakit", "KrediKarti", "Havale" }); this.cmbOdeme.SelectedIndex=0;
+            this.lblDurum.AutoSize=true; this.lblDurum.Location=new System.Drawing.Point(770,30); this.lblDurum.Text="Durum:"; this.cmbDurum.DropDownStyle=System.Windows.Forms.ComboBoxStyle.DropDownList; this.cmbDurum.Location=new System.Drawing.Point(830,27); this.cmbDurum.Size=new System.Drawing.Size(130,23); this.cmbDurum.Items.AddRange(new object[] { "Tamamlandi", "Beklemede", "Iptal" }); this.cmbDurum.SelectedIndex=0;
+            this.lblAciklama.AutoSize=true; this.lblAciklama.Location=new System.Drawing.Point(20,65); this.lblAciklama.Text="Açıklama:"; this.txtAciklama.Location=new System.Drawing.Point(90,62); this.txtAciklama.Size=new System.Drawing.Size(520,23);
+            this.btnEkle.BackColor=System.Drawing.Color.FromArgb(76,175,80); this.btnEkle.FlatStyle=System.Windows.Forms.FlatStyle.Flat; this.btnEkle.ForeColor=System.Drawing.Color.White; this.btnEkle.Location=new System.Drawing.Point(20,100); this.btnEkle.Size=new System.Drawing.Size(110,35); this.btnEkle.Text="➕ Ekle"; this.btnEkle.Click+=new System.EventHandler(this.btnEkle_Click);
+            this.btnGuncelle.BackColor=System.Drawing.Color.FromArgb(33,150,243); this.btnGuncelle.FlatStyle=System.Windows.Forms.FlatStyle.Flat; this.btnGuncelle.ForeColor=System.Drawing.Color.White; this.btnGuncelle.Location=new System.Drawing.Point(140,100); this.btnGuncelle.Size=new System.Drawing.Size(110,35); this.btnGuncelle.Text="✏️ Güncelle"; this.btnGuncelle.Click+=new System.EventHandler(this.btnGuncelle_Click);
+            this.btnSil.BackColor=System.Drawing.Color.FromArgb(229,57,53); this.btnSil.FlatStyle=System.Windows.Forms.FlatStyle.Flat; this.btnSil.ForeColor=System.Drawing.Color.White; this.btnSil.Location=new System.Drawing.Point(260,100); this.btnSil.Size=new System.Drawing.Size(110,35); this.btnSil.Text="🗑️ Sil"; this.btnSil.Click+=new System.EventHandler(this.btnSil_Click);
+            this.btnListele.BackColor=System.Drawing.Color.FromArgb(96,125,139); this.btnListele.FlatStyle=System.Windows.Forms.FlatStyle.Flat; this.btnListele.ForeColor=System.Drawing.Color.White; this.btnListele.Location=new System.Drawing.Point(380,100); this.btnListele.Size=new System.Drawing.Size(110,35); this.btnListele.Text="📋 Listele"; this.btnListele.Click+=new System.EventHandler(this.btnListele_Click);
+            this.btnGetir.BackColor=System.Drawing.Color.FromArgb(255,152,0); this.btnGetir.FlatStyle=System.Windows.Forms.FlatStyle.Flat; this.btnGetir.ForeColor=System.Drawing.Color.White; this.btnGetir.Location=new System.Drawing.Point(500,100); this.btnGetir.Size=new System.Drawing.Size(110,35); this.btnGetir.Text="🔎 Getir (ID)"; this.btnGetir.Click+=new System.EventHandler(this.btnGetir_Click);
+            this.btnTemizle.BackColor=System.Drawing.Color.FromArgb(158,158,158); this.btnTemizle.FlatStyle=System.Windows.Forms.FlatStyle.Flat; this.btnTemizle.ForeColor=System.Drawing.Color.White; this.btnTemizle.Location=new System.Drawing.Point(620,100); this.btnTemizle.Size=new System.Drawing.Size(110,35); this.btnTemizle.Text="🧹 Temizle"; this.btnTemizle.Click+=new System.EventHandler(this.btnTemizle_Click);
+            this.grpForm.Controls.AddRange(new System.Windows.Forms.Control[] { this.btnTemizle,this.btnGetir,this.btnListele,this.btnSil,this.btnGuncelle,this.btnEkle,this.txtAciklama,this.lblAciklama,this.cmbDurum,this.lblDurum,this.cmbOdeme,this.lblOdeme,this.cmbMusteri,this.lblMusteri,this.txtId,this.lblId });
+            this.dgv.AllowUserToAddRows=false; this.dgv.AllowUserToDeleteRows=false; this.dgv.AutoSizeColumnsMode=System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill; this.dgv.BackgroundColor=System.Drawing.Color.White; this.dgv.Dock=System.Windows.Forms.DockStyle.Fill; this.dgv.Location=new System.Drawing.Point(0,200); this.dgv.MultiSelect=false; this.dgv.ReadOnly=true; this.dgv.RowHeadersVisible=false; this.dgv.SelectionMode=System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect; this.dgv.Size=new System.Drawing.Size(1000,320); this.dgv.CellClick+=new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_CellClick);
+            this.lblDurum2.BackColor=System.Drawing.Color.FromArgb(245,245,245); this.lblDurum2.Dock=System.Windows.Forms.DockStyle.Bottom; this.lblDurum2.Location=new System.Drawing.Point(0,520); this.lblDurum2.Padding=new System.Windows.Forms.Padding(10,0,0,0); this.lblDurum2.Size=new System.Drawing.Size(1000,30); this.lblDurum2.Text="Hazır."; this.lblDurum2.TextAlign=System.Drawing.ContentAlignment.MiddleLeft;
+            this.AutoScaleDimensions=new System.Drawing.SizeF(7F,15F); this.AutoScaleMode=System.Windows.Forms.AutoScaleMode.Font; this.BackColor=System.Drawing.Color.White; this.ClientSize=new System.Drawing.Size(1000,550);
+            this.Controls.Add(this.dgv); this.Controls.Add(this.lblDurum2); this.Controls.Add(this.grpForm); this.Controls.Add(this.lblBaslik);
+            this.Font=new System.Drawing.Font("Segoe UI",9F); this.Name="SatislarForm"; this.StartPosition=System.Windows.Forms.FormStartPosition.CenterParent; this.Text="Satışlar"; this.Load+=new System.EventHandler(this.SatislarForm_Load);
+            this.grpForm.ResumeLayout(false); this.grpForm.PerformLayout(); ((System.ComponentModel.ISupportInitialize)(this.dgv)).EndInit(); this.ResumeLayout(false);
+        }
+        private System.Windows.Forms.Label lblBaslik; private System.Windows.Forms.GroupBox grpForm;
+        private System.Windows.Forms.Label lblId; private System.Windows.Forms.TextBox txtId; private System.Windows.Forms.Label lblMusteri; private System.Windows.Forms.ComboBox cmbMusteri; private System.Windows.Forms.Label lblOdeme; private System.Windows.Forms.ComboBox cmbOdeme; private System.Windows.Forms.Label lblDurum; private System.Windows.Forms.ComboBox cmbDurum; private System.Windows.Forms.Label lblAciklama; private System.Windows.Forms.TextBox txtAciklama;
+        private System.Windows.Forms.Button btnEkle; private System.Windows.Forms.Button btnGuncelle; private System.Windows.Forms.Button btnSil; private System.Windows.Forms.Button btnListele; private System.Windows.Forms.Button btnGetir; private System.Windows.Forms.Button btnTemizle;
+        private System.Windows.Forms.DataGridView dgv; private System.Windows.Forms.Label lblDurum2;
+    }
+}
